@@ -1,0 +1,13 @@
+import time
+
+def check_light():
+    hour = time.localtime().tm_hour
+    
+    if 18 <= hour or hour < 6:
+        print("🌙 Night detected → Light ON")
+    else:
+        print("☀️ Day detected → Light OFF")
+
+while True:
+    check_light()
+    time.sleep(5)   # check every 5 seconds
